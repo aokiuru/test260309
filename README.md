@@ -31,3 +31,14 @@ git push : 로컬 저장소의 내용을 원격 저장소로 반영
 # frontend 라는 이름으로 프로젝트 생성
 
 npx create-react-app frontend
+
+# frontend 명령어
+
+```bash
+# frontend라는 이름으로 프론트앤드 프로젝트 생성
+npx create-react-app frontend
+# frontend 폴더로 이동
+cd frontend
+# frontend 실행
+npm run start
+```
